@@ -1,0 +1,14 @@
+node_modules/
+.pnpm-store/
+.npm-cache/
+.build/
+dist/*
+!dist/PortForwarder.zip
+!dist/PortForwarder-*.zip
+!dist/SHA256SUMS
+out/
+*.log
+*.pyc
+__pycache__/
+.DS_Store
+.vscode/settings.json

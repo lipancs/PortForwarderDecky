@@ -1,0 +1,11 @@
+{
+  "name": "PortForwarder",
+  "author": "lipancs",
+  "flags": ["root"],
+  "api_version": 1,
+  "publish": {
+    "tags": ["network", "port-forwarding", "rinetd", "root", "utility"],
+    "description": "Create TCP/UDP port forwards on SteamOS, managed from the Quick Access Menu.",
+    "image": "https://raw.githubusercontent.com/lipancs/PortForwarderDecky/main/assets/logo.png"
+  }
+}

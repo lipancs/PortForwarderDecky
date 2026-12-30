@@ -1,0 +1,37 @@
+{
+  "name": "decky-port-forward",
+  "version": "0.1.0",
+  "description": "Decky Loader plugin that manages TCP/UDP port forwarding on SteamOS with rinetd",
+  "type": "module",
+  "license": "GPL-2.0-or-later",
+  "author": "lipancs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lipancs/PortForwarderDecky.git"
+  },
+  "homepage": "https://github.com/lipancs/PortForwarderDecky#readme",
+  "bugs": {
+    "url": "https://github.com/lipancs/PortForwarderDecky/issues"
+  },
+  "scripts": {
+    "build": "rollup -c",
+    "watch": "rollup -c -w",
+    "typecheck": "tsc --noEmit",
+    "test:backend": "python3 -m unittest discover -s tests -v",
+    "test": "pnpm run typecheck && pnpm run test:backend",
+    "package": "bash scripts/package.sh"
+  },
+  "dependencies": {
+    "@decky/api": "^1.2.0",
+    "react-icons": "^5.3.0",
+    "tslib": "^2.7.0"
+  },
+  "devDependencies": {
+    "@decky/rollup": "^1.0.2",
+    "@decky/ui": "^5.0.4",
+    "@types/react": "19.1.1",
+    "@types/react-dom": "19.1.1",
+    "rollup": "^4.53.3",
+    "typescript": "^5.6.2"
+  }
+}
